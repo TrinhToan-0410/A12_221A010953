@@ -83,7 +83,7 @@ public class MainActivity extends AppCompatActivity {
         String lop = edtLop.getText().toString().trim();
         String diemStr = edtDiem.getText().toString().trim();
  
-        if (maSv.length() != 10) {
+        if (!maSv.matches("[A-Za-z0-9]{10}")) {
             edtMaSv.setError(getString(R.string.err_ma_sv));
             edtMaSv.requestFocus();
             return;
